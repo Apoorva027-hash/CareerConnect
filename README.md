@@ -1,16 +1,74 @@
-# React + Vite
+# CareerConnect – Job & Internship Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CareerConnect is a responsive job and internship portal built using React.js. It helps students explore job opportunities, find internships, save jobs, and manage their applications through a simple interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse and search jobs.
+- Explore internship opportunities.
+- Filter opportunities by category.
+- Save and unsave jobs.
+- View detailed job information.
+- Student dashboard.
+- Register and login interface.
+- Resume upload and management.
+- Track job applications.
+- Recruiter dashboard.
+- Post new job opportunities.
+- Responsive user interface.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- LocalStorage
+- Vite
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Apoorva027-hash/CareerConnect.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd CareerConnect
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Important Note
+
+This is a frontend demonstration project. It uses browser LocalStorage for demo data management. Authentication is not connected to a real backend, and job listings are sample data.
+
+## Future Improvements
+
+- Backend integration.
+- Database connectivity.
+- Secure user authentication.
+- Real-time job listings.
+- Online job application system.
+
+## Author
+
+**Apoorva Silswal**
+
+GitHub: https://github.com/Apoorva027-hash
